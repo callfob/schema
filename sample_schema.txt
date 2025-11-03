@@ -1,0 +1,87 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Fob James Law Firm",
+  "image": "https://callfob.com/wp-content/uploads/2025/10/burn-injury-lawyer.jpg",
+  "@id": "https://callfob.com/",
+  "url": "https://callfob.com/",
+  "telephone": "+1-205-407-6009",
+  "priceRange": "Free Consultation",
+  "founder": {
+    "@type": "Person",
+    "name": "Fob James IV"
+  },
+  "foundingDate": "2020",
+  "description": "Fob James Law Firm represents victims of Starbucks coffee burns and other serious injuries in Birmingham, AL and Atlanta, GA. Our Starbucks burn lawyers help clients recover compensation for scald injuries caused by improperly secured lids or hot beverages.",
+  "knowsAbout": [
+    "Starbucks burn lawyer Birmingham",
+    "Atlanta Starbucks hot coffee injury attorney",
+    "coffee spill injury lawyer",
+    "Starbucks burn lawsuit",
+    "hot beverage injury attorney",
+    "personal injury lawyer Birmingham AL",
+    "personal injury attorney Atlanta GA"
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Birmingham",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Birmingham",
+        "addressRegion": "AL",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Atlanta",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Atlanta",
+        "addressRegion": "GA",
+        "addressCountry": "US"
+      }
+    }
+  ],
+  "address": [
+    {
+      "@type": "PostalAddress",
+      "streetAddress": "2226 1st Ave S, Suite 105",
+      "addressLocality": "Birmingham",
+      "addressRegion": "AL",
+      "postalCode": "35233",
+      "addressCountry": "US"
+    },
+    {
+      "@type": "PostalAddress",
+      "streetAddress": "1718 Peachtree St NW, Suite 332",
+      "addressLocality": "Atlanta",
+      "addressRegion": "GA",
+      "postalCode": "30309",
+      "addressCountry": "US"
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/callfob",
+    "https://www.linkedin.com/company/callfob",
+    "https://twitter.com/callfob",
+    "https://www.instagram.com/fobjameslaw"
+  ]
+}
+</script>
